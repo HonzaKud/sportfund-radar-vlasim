@@ -3,7 +3,7 @@
   "brand": "SportFund Radar",
   "title": "Možnosti pro hokej Vlašim",
   "asOf": "2026-10-04",
-  "generatedAt": "2027-01-01T13:20:36+00:00",
+  "generatedAt": "2027-01-02T11:52:58+00:00",
   "method": "Pravidlové třídění bez placeného AI API",
   "sources": [
     {
@@ -256,7 +256,7 @@
       "deadline": "2026-11-12",
       "deadlineLabel": "Uzávěrka žádostí",
       "firstFound": "2026-10-04",
-      "lastChecked": "2027-01-01T13:20:36+00:00",
+      "lastChecked": "2027-01-02T11:52:58+00:00",
       "verifiedAt": "2026-10-04",
       "evidence": "Ověřený zdroj; vhodnost je odhad",
       "recurring": true,
@@ -312,7 +312,7 @@
       "deadline": "2026-11-10",
       "deadlineLabel": "Konec hlasování, nikoli registrace",
       "firstFound": "2026-10-04",
-      "lastChecked": "2027-01-01T13:20:36+00:00",
+      "lastChecked": "2027-01-02T11:52:58+00:00",
       "verifiedAt": "2026-10-04",
       "evidence": "Ověřený zdroj; vhodnost je odhad",
       "recurring": true,
@@ -352,7 +352,7 @@
       "deadline": null,
       "deadlineLabel": "Termín ověřit",
       "firstFound": "2026-10-04",
-      "lastChecked": "2027-01-01T13:20:36+00:00",
+      "lastChecked": "2027-01-02T11:52:58+00:00",
       "verifiedAt": "2026-10-04",
       "evidence": "Ověřený zdroj; vhodnost je odhad",
       "recurring": true,
@@ -397,7 +397,7 @@
       "deadline": null,
       "deadlineLabel": "Další ročník nepotvrzen",
       "firstFound": "2026-10-04",
-      "lastChecked": "2027-01-01T13:20:36+00:00",
+      "lastChecked": "2027-01-02T11:52:58+00:00",
       "verifiedAt": "2026-10-04",
       "evidence": "Ověřený zdroj; vhodnost je odhad",
       "recurring": true,
@@ -992,6 +992,10 @@
         {
           "date": "2027-01-01T13:20:36+00:00",
           "event": "Vlašim — historie partnerů: změna obsahu, ověřit podmínky."
+        },
+        {
+          "date": "2027-01-02T11:52:58+00:00",
+          "event": "Vlašim — historie partnerů: změna obsahu, ověřit podmínky."
         }
       ],
       "existing": true,
@@ -1095,7 +1099,7 @@
       "deadline": null,
       "deadlineLabel": "Termín ověřit",
       "firstFound": "2026-10-04",
-      "lastChecked": "2027-01-01T13:20:36+00:00",
+      "lastChecked": "2027-01-02T11:52:58+00:00",
       "verifiedAt": "2026-10-04",
       "evidence": "Ověřený zdroj; vhodnost je odhad",
       "recurring": true,
@@ -1173,7 +1177,7 @@
       "deadline": null,
       "deadlineLabel": "Termín ověřit",
       "firstFound": "2026-10-04",
-      "lastChecked": "2027-01-01T13:20:36+00:00",
+      "lastChecked": "2027-01-02T11:52:58+00:00",
       "verifiedAt": "2026-10-04",
       "evidence": "Ověřený zdroj; vhodnost je odhad",
       "recurring": true,
@@ -1302,7 +1306,7 @@
       "deadline": "2026-12-31",
       "deadlineLabel": "Online podání VZP",
       "firstFound": "2026-10-04",
-      "lastChecked": "2027-01-01T13:20:36+00:00",
+      "lastChecked": "2027-01-02T11:52:58+00:00",
       "verifiedAt": "2026-10-04",
       "evidence": "Ověřený zdroj; vhodnost je odhad",
       "recurring": true,
@@ -1352,7 +1356,7 @@
       "deadline": null,
       "deadlineLabel": "Termín ověřit",
       "firstFound": "2026-10-04",
-      "lastChecked": "2027-01-01T13:20:36+00:00",
+      "lastChecked": "2027-01-02T11:52:58+00:00",
       "verifiedAt": "2026-10-04",
       "evidence": "Ověřený zdroj; vhodnost je odhad",
       "recurring": true,
@@ -1404,7 +1408,7 @@
       "deadline": null,
       "deadlineLabel": "Termín ověřit",
       "firstFound": "2026-10-04",
-      "lastChecked": "2027-01-01T13:20:36+00:00",
+      "lastChecked": "2027-01-02T11:52:58+00:00",
       "verifiedAt": "2026-10-04",
       "evidence": "Ověřený zdroj; vhodnost je odhad",
       "recurring": false,
@@ -1873,6 +1877,10 @@
         {
           "date": "2027-01-01T13:20:36+00:00",
           "event": "Vlašim — historie partnerů: změna obsahu, ověřit podmínky."
+        },
+        {
+          "date": "2027-01-02T11:52:58+00:00",
+          "event": "Vlašim — historie partnerů: změna obsahu, ověřit podmínky."
         }
       ],
       "existing": true,
@@ -1891,7 +1899,7 @@
       "deadline": null,
       "deadlineLabel": "Termín ověřit",
       "firstFound": "2026-10-04",
-      "lastChecked": "2027-01-01T13:20:36+00:00",
+      "lastChecked": "2027-01-02T11:52:58+00:00",
       "verifiedAt": "2026-10-04",
       "evidence": "Ověřený zdroj; vhodnost je odhad",
       "recurring": false,
@@ -2102,7 +2110,7 @@
       "deadline": null,
       "deadlineLabel": "Termín ověřit",
       "firstFound": "2026-10-04",
-      "lastChecked": "2027-01-01T13:20:36+00:00",
+      "lastChecked": "2027-01-02T11:52:58+00:00",
       "verifiedAt": "2026-10-04",
       "evidence": "Ověřený zdroj; vhodnost je odhad",
       "recurring": false,
@@ -2149,7 +2157,7 @@
       "deadline": null,
       "deadlineLabel": "Termín ověřit",
       "firstFound": "2026-10-04",
-      "lastChecked": "2027-01-01T13:20:36+00:00",
+      "lastChecked": "2027-01-02T11:52:58+00:00",
       "verifiedAt": "2026-10-04",
       "evidence": "Ověřený zdroj; vhodnost je odhad",
       "recurring": false,
@@ -2227,7 +2235,7 @@
       "deadline": null,
       "deadlineLabel": "Termín ověřit",
       "firstFound": "2026-10-04",
-      "lastChecked": "2027-01-01T13:20:36+00:00",
+      "lastChecked": "2027-01-02T11:52:58+00:00",
       "verifiedAt": "2026-10-04",
       "evidence": "Ověřený zdroj; vhodnost je odhad",
       "recurring": false,
@@ -2606,6 +2614,10 @@
         {
           "date": "2027-01-01T13:20:36+00:00",
           "event": "Vlašim — historie partnerů: změna obsahu, ověřit podmínky."
+        },
+        {
+          "date": "2027-01-02T11:52:58+00:00",
+          "event": "Vlašim — historie partnerů: změna obsahu, ověřit podmínky."
         }
       ],
       "company": "Sellier & Bellot",
@@ -2680,7 +2692,7 @@
       "deadline": null,
       "deadlineLabel": "Termín ověřit",
       "firstFound": "2026-10-04",
-      "lastChecked": "2027-01-01T13:20:36+00:00",
+      "lastChecked": "2027-01-02T11:52:58+00:00",
       "verifiedAt": "2026-10-04",
       "evidence": "Ověřený zdroj; vhodnost je odhad",
       "recurring": false,
@@ -2720,7 +2732,7 @@
       "deadline": null,
       "deadlineLabel": "Termín ověřit",
       "firstFound": "2026-10-04",
-      "lastChecked": "2027-01-01T13:20:36+00:00",
+      "lastChecked": "2027-01-02T11:52:58+00:00",
       "verifiedAt": "2026-10-04",
       "evidence": "Ověřený zdroj; vhodnost je odhad",
       "recurring": false,
@@ -2895,7 +2907,7 @@
       "deadline": null,
       "deadlineLabel": "Termín ověřit",
       "firstFound": "2026-10-04",
-      "lastChecked": "2027-01-01T13:20:36+00:00",
+      "lastChecked": "2027-01-02T11:52:58+00:00",
       "verifiedAt": "2026-10-04",
       "evidence": "Ověřený zdroj; vhodnost je odhad",
       "recurring": false,
@@ -3020,7 +3032,7 @@
       "deadline": "2026-02-02",
       "deadlineLabel": "Ukončený příjem žádostí",
       "firstFound": "2026-10-04",
-      "lastChecked": "2027-01-01T13:20:36+00:00",
+      "lastChecked": "2027-01-02T11:52:58+00:00",
       "verifiedAt": "2026-10-04",
       "evidence": "Ověřený zdroj; vhodnost je odhad",
       "recurring": true,
@@ -3130,7 +3142,7 @@
       "url": "https://www.ivlasim.cz/reklama/partner",
       "sourceId": "historie-partneru",
       "firstFound": "2027-01-01T13:20:36+00:00",
-      "lastChecked": "2027-01-01T13:20:36+00:00",
+      "lastChecked": "2027-01-02T11:52:58+00:00",
       "status": "unreviewed",
       "score": 64,
       "idea": "Ověřit podmínky, aktuální ročník a způsobilost vlašimského hokeje v původním zdroji.",
@@ -3143,7 +3155,7 @@
       "url": "https://www.ivlasim.cz/vlasim-ziskala-evropskou-dotaci-176-milionu-korun-na-chodnik-smerem-k-pavlovicim",
       "sourceId": "historie-partneru",
       "firstFound": "2027-01-01T13:20:36+00:00",
-      "lastChecked": "2027-01-01T13:20:36+00:00",
+      "lastChecked": "2027-01-02T11:52:58+00:00",
       "status": "unreviewed",
       "score": 64,
       "idea": "Ověřit podmínky, aktuální ročník a způsobilost vlašimského hokeje v původním zdroji.",
@@ -3159,7 +3171,7 @@
       "url": "https://www.nadacevia.cz/koho-jsme-podporili",
       "sourceId": "via",
       "firstFound": "2026-12-29T13:14:10+00:00",
-      "lastChecked": "2027-01-01T13:20:36+00:00",
+      "lastChecked": "2027-01-02T11:52:58+00:00",
       "status": "unreviewed",
       "score": 35,
       "idea": "Ověřit podmínky, aktuální ročník a způsobilost vlašimského hokeje v původním zdroji.",
@@ -3172,7 +3184,7 @@
       "url": "https://www.nadacevia.cz/nabidka-programu/misto-kde-zijeme/rychle-granty",
       "sourceId": "via",
       "firstFound": "2026-12-29T13:14:10+00:00",
-      "lastChecked": "2027-01-01T13:20:36+00:00",
+      "lastChecked": "2027-01-02T11:52:58+00:00",
       "status": "unreviewed",
       "score": 35,
       "idea": "Ověřit podmínky, aktuální ročník a způsobilost vlašimského hokeje v původním zdroji.",
@@ -3211,7 +3223,7 @@
       "url": "https://sck.cuscz.cz/2026/12/17/stredocesky-kraj-vyhlasil-sportovni-dotace-pro-rok-2027",
       "sourceId": "cus",
       "firstFound": "2026-12-18T10:54:25+00:00",
-      "lastChecked": "2027-01-01T13:20:36+00:00",
+      "lastChecked": "2027-01-02T11:52:58+00:00",
       "status": "unreviewed",
       "score": 55,
       "idea": "Ověřit podmínky, aktuální ročník a způsobilost vlašimského hokeje v původním zdroji.",
@@ -3226,7 +3238,7 @@
       "url": "https://sck.cuscz.cz/2026/12/16/muj-klub-2026-prakticky-pruvodce-vyuctovanim-dotace-pro-sportovni-kluby",
       "sourceId": "cus",
       "firstFound": "2026-12-17T11:23:51+00:00",
-      "lastChecked": "2027-01-01T13:20:36+00:00",
+      "lastChecked": "2027-01-02T11:52:58+00:00",
       "status": "unreviewed",
       "score": 55,
       "idea": "Ověřit podmínky, aktuální ročník a způsobilost vlašimského hokeje v původním zdroji.",
@@ -3470,7 +3482,7 @@
       "url": "https://nsa.gov.cz/erasmus-sport",
       "sourceId": "nsa",
       "firstFound": "2026-11-02T12:59:17+00:00",
-      "lastChecked": "2027-01-01T13:20:36+00:00",
+      "lastChecked": "2027-01-02T11:52:58+00:00",
       "status": "unreviewed",
       "score": 55,
       "idea": "Ověřit podmínky, aktuální ročník a způsobilost vlašimského hokeje v původním zdroji.",
@@ -3538,7 +3550,7 @@
       "url": "https://www.masblanik.cz/exkurze_a_partnerstvi",
       "sourceId": "mas",
       "firstFound": "2026-10-07T10:45:21+00:00",
-      "lastChecked": "2027-01-01T13:20:36+00:00",
+      "lastChecked": "2027-01-02T11:52:58+00:00",
       "status": "unreviewed",
       "score": 64,
       "idea": "Ověřit podmínky, aktuální ročník a způsobilost vlašimského hokeje v původním zdroji.",
@@ -3553,7 +3565,7 @@
       "url": "https://www.ivlasim.cz/firma/charita-vlasim",
       "sourceId": "historie-partneru",
       "firstFound": "2026-10-05T12:37:40+00:00",
-      "lastChecked": "2027-01-01T13:20:36+00:00",
+      "lastChecked": "2027-01-02T11:52:58+00:00",
       "status": "unreviewed",
       "score": 64,
       "idea": "Ověřit podmínky, aktuální ročník a způsobilost vlašimského hokeje v původním zdroji.",
@@ -3592,7 +3604,7 @@
       "url": "https://hcvlasim.cz/text/vystroj",
       "sourceId": "vlasim",
       "firstFound": "2026-10-04T15:55:22+00:00",
-      "lastChecked": "2027-01-01T13:20:36+00:00",
+      "lastChecked": "2027-01-02T11:52:58+00:00",
       "status": "unreviewed",
       "score": 79,
       "idea": "Ověřit podmínky, aktuální ročník a způsobilost vlašimského hokeje v původním zdroji.",
@@ -3607,7 +3619,7 @@
       "url": "https://hcvlasim.cz/text/svedsko",
       "sourceId": "vlasim",
       "firstFound": "2026-10-04T15:55:22+00:00",
-      "lastChecked": "2027-01-01T13:20:36+00:00",
+      "lastChecked": "2027-01-02T11:52:58+00:00",
       "status": "unreviewed",
       "score": 79,
       "idea": "Ověřit podmínky, aktuální ročník a způsobilost vlašimského hokeje v původním zdroji.",
@@ -3622,7 +3634,7 @@
       "url": "https://hcvlasim.cz/text/svedsko-2",
       "sourceId": "vlasim",
       "firstFound": "2026-10-04T15:55:22+00:00",
-      "lastChecked": "2027-01-01T13:20:36+00:00",
+      "lastChecked": "2027-01-02T11:52:58+00:00",
       "status": "unreviewed",
       "score": 79,
       "idea": "Ověřit podmínky, aktuální ročník a způsobilost vlašimského hokeje v původním zdroji.",
@@ -3650,7 +3662,7 @@
       "url": "https://rytirikladno.cz/partners",
       "sourceId": "kladno",
       "firstFound": "2026-10-04T15:55:22+00:00",
-      "lastChecked": "2027-01-01T13:20:36+00:00",
+      "lastChecked": "2027-01-02T11:52:58+00:00",
       "status": "unreviewed",
       "score": 70,
       "idea": "Tohle by šlo zkusit i ve Vlašimi: ověřit mechanismus podpory, příjemce a podmínky; potom navrhnout obdobný mládežnický projekt.",
@@ -3663,7 +3675,7 @@
       "url": "https://rytirikladno.cz/text/partnerutkani",
       "sourceId": "kladno",
       "firstFound": "2026-10-04T15:55:22+00:00",
-      "lastChecked": "2027-01-01T13:20:36+00:00",
+      "lastChecked": "2027-01-02T11:52:58+00:00",
       "status": "unreviewed",
       "score": 70,
       "idea": "Tohle by šlo zkusit i ve Vlašimi: ověřit mechanismus podpory, příjemce a podmínky; potom navrhnout obdobný mládežnický projekt.",
@@ -3676,7 +3688,7 @@
       "url": "https://www.masblanik.cz/podporene-projekty",
       "sourceId": "mas",
       "firstFound": "2026-10-04T15:55:22+00:00",
-      "lastChecked": "2027-01-01T13:20:36+00:00",
+      "lastChecked": "2027-01-02T11:52:58+00:00",
       "status": "unreviewed",
       "score": 64,
       "idea": "Ověřit podmínky, aktuální ročník a způsobilost vlašimského hokeje v původním zdroji.",
@@ -3705,7 +3717,7 @@
       "url": "https://www.ivlasim.cz/firma/vinoteka-miluse",
       "sourceId": "historie-partneru",
       "firstFound": "2026-10-04T15:55:22+00:00",
-      "lastChecked": "2027-01-01T13:20:36+00:00",
+      "lastChecked": "2027-01-02T11:52:58+00:00",
       "status": "unreviewed",
       "score": 64,
       "idea": "Ověřit podmínky, aktuální ročník a způsobilost vlašimského hokeje v původním zdroji.",
@@ -3733,7 +3745,7 @@
       "url": "https://nsa.gov.cz/dotace-investicni",
       "sourceId": "nsa",
       "firstFound": "2026-10-04T15:55:22+00:00",
-      "lastChecked": "2027-01-01T13:20:36+00:00",
+      "lastChecked": "2027-01-02T11:52:58+00:00",
       "status": "unreviewed",
       "score": 55,
       "idea": "Ověřit podmínky, aktuální ročník a způsobilost vlašimského hokeje v původním zdroji.",
@@ -3748,7 +3760,7 @@
       "url": "https://nsa.gov.cz/dotace-neinvesticni",
       "sourceId": "nsa",
       "firstFound": "2026-10-04T15:55:22+00:00",
-      "lastChecked": "2027-01-01T13:20:36+00:00",
+      "lastChecked": "2027-01-02T11:52:58+00:00",
       "status": "unreviewed",
       "score": 55,
       "idea": "Ověřit podmínky, aktuální ročník a způsobilost vlašimského hokeje v původním zdroji.",
@@ -3763,7 +3775,7 @@
       "url": "https://nsa.gov.cz/dotace-neinvesticni-parasport",
       "sourceId": "nsa",
       "firstFound": "2026-10-04T15:55:22+00:00",
-      "lastChecked": "2027-01-01T13:20:36+00:00",
+      "lastChecked": "2027-01-02T11:52:58+00:00",
       "status": "unreviewed",
       "score": 55,
       "idea": "Ověřit podmínky, aktuální ročník a způsobilost vlašimského hokeje v původním zdroji.",
@@ -3793,7 +3805,7 @@
       "url": "https://www.dzs.cz/en/projects-and-grants",
       "sourceId": "erasmus",
       "firstFound": "2026-10-04T15:55:22+00:00",
-      "lastChecked": "2027-01-01T13:20:36+00:00",
+      "lastChecked": "2027-01-02T11:52:58+00:00",
       "status": "unreviewed",
       "score": 55,
       "idea": "Ověřit podmínky, aktuální ročník a způsobilost vlašimského hokeje v původním zdroji.",
@@ -3808,7 +3820,7 @@
       "url": "https://www.dzs.cz/en/program/erasmus/projects-and-grants",
       "sourceId": "erasmus",
       "firstFound": "2026-10-04T15:55:22+00:00",
-      "lastChecked": "2027-01-01T13:20:36+00:00",
+      "lastChecked": "2027-01-02T11:52:58+00:00",
       "status": "unreviewed",
       "score": 55,
       "idea": "Ověřit podmínky, aktuální ročník a způsobilost vlašimského hokeje v původním zdroji.",
@@ -3823,7 +3835,7 @@
       "url": "https://www.dzs.cz/en/node/1295",
       "sourceId": "erasmus",
       "firstFound": "2026-10-04T15:55:22+00:00",
-      "lastChecked": "2027-01-01T13:20:36+00:00",
+      "lastChecked": "2027-01-02T11:52:58+00:00",
       "status": "unreviewed",
       "score": 55,
       "idea": "Ověřit podmínky, aktuální ročník a způsobilost vlašimského hokeje v původním zdroji.",
@@ -3838,7 +3850,7 @@
       "url": "https://www.dzs.cz/en/node/1301",
       "sourceId": "erasmus",
       "firstFound": "2026-10-04T15:55:22+00:00",
-      "lastChecked": "2027-01-01T13:20:36+00:00",
+      "lastChecked": "2027-01-02T11:52:58+00:00",
       "status": "unreviewed",
       "score": 55,
       "idea": "Ověřit podmínky, aktuální ročník a způsobilost vlašimského hokeje v původním zdroji.",
@@ -3853,7 +3865,7 @@
       "url": "https://www.nadacecez.cz/cs/vyhlasovana-grantova-rizeni",
       "sourceId": "cez",
       "firstFound": "2026-10-04T15:55:22+00:00",
-      "lastChecked": "2027-01-01T13:20:36+00:00",
+      "lastChecked": "2027-01-02T11:52:58+00:00",
       "status": "unreviewed",
       "score": 55,
       "idea": "Ověřit podmínky, aktuální ročník a způsobilost vlašimského hokeje v původním zdroji.",
@@ -3866,7 +3878,7 @@
       "url": "https://www.nadacecez.cz/cs/o-nadaci",
       "sourceId": "cez",
       "firstFound": "2026-10-04T15:55:22+00:00",
-      "lastChecked": "2027-01-01T13:20:36+00:00",
+      "lastChecked": "2027-01-02T11:52:58+00:00",
       "status": "unreviewed",
       "score": 55,
       "idea": "Ověřit podmínky, aktuální ročník a způsobilost vlašimského hokeje v původním zdroji.",
@@ -3881,7 +3893,7 @@
       "url": "https://www.nadacecez.cz/cs/vyhlasovana-grantova-rizeni/zamestnanecke-granty-110067",
       "sourceId": "cez",
       "firstFound": "2026-10-04T15:55:22+00:00",
-      "lastChecked": "2027-01-01T13:20:36+00:00",
+      "lastChecked": "2027-01-02T11:52:58+00:00",
       "status": "unreviewed",
       "score": 55,
       "idea": "Ověřit podmínky, aktuální ročník a způsobilost vlašimského hokeje v původním zdroji.",
@@ -3894,7 +3906,7 @@
       "url": "https://www.nadacecez.cz/cs/kde-pomahame",
       "sourceId": "cez-novinky",
       "firstFound": "2026-10-04T15:55:22+00:00",
-      "lastChecked": "2027-01-01T13:20:36+00:00",
+      "lastChecked": "2027-01-02T11:52:58+00:00",
       "status": "unreviewed",
       "score": 55,
       "idea": "Ověřit podmínky, aktuální ročník a způsobilost vlašimského hokeje v původním zdroji.",
@@ -3907,7 +3919,7 @@
       "url": "https://www.nadacecez.cz/cs/vyhlasovana-grantova-rizeni/oranzove-hriste-110045",
       "sourceId": "cez-novinky",
       "firstFound": "2026-10-04T15:55:22+00:00",
-      "lastChecked": "2027-01-01T13:20:36+00:00",
+      "lastChecked": "2027-01-02T11:52:58+00:00",
       "status": "unreviewed",
       "score": 55,
       "idea": "Ověřit podmínky, aktuální ročník a způsobilost vlašimského hokeje v původním zdroji.",
@@ -3946,7 +3958,7 @@
       "url": "https://www.niersberger.cz/",
       "sourceId": "niersberger",
       "firstFound": "2026-10-04T15:55:22+00:00",
-      "lastChecked": "2027-01-01T13:20:36+00:00",
+      "lastChecked": "2027-01-02T11:52:58+00:00",
       "status": "unreviewed",
       "score": 55,
       "idea": "Prověřit vztah firmy ke sportu a stávajícím partnerům; připravit návrh věcné či finanční spolupráce.",
@@ -3959,7 +3971,7 @@
       "url": "https://www.darujme.cz/darcovska-vyzva",
       "sourceId": "aikido",
       "firstFound": "2026-10-04T15:55:22+00:00",
-      "lastChecked": "2027-01-01T13:20:36+00:00",
+      "lastChecked": "2027-01-02T11:52:58+00:00",
       "status": "unreviewed",
       "score": 55,
       "idea": "Tohle by šlo zkusit i ve Vlašimi: ověřit mechanismus podpory, příjemce a podmínky; potom navrhnout obdobný mládežnický projekt.",
@@ -3987,7 +3999,7 @@
       "url": "https://www.masblanik.cz/dotacni-poradenstvi",
       "sourceId": "mas",
       "firstFound": "2026-10-04T15:55:22+00:00",
-      "lastChecked": "2027-01-01T13:20:36+00:00",
+      "lastChecked": "2027-01-02T11:52:58+00:00",
       "status": "unreviewed",
       "score": 44,
       "idea": "Ověřit podmínky, aktuální ročník a způsobilost vlašimského hokeje v původním zdroji.",
@@ -4002,7 +4014,7 @@
       "url": "https://www.masblanik.cz/podpora-cinnosti-mas-blanik",
       "sourceId": "mas",
       "firstFound": "2026-10-04T15:55:22+00:00",
-      "lastChecked": "2027-01-01T13:20:36+00:00",
+      "lastChecked": "2027-01-02T11:52:58+00:00",
       "status": "unreviewed",
       "score": 44,
       "idea": "Ověřit podmínky, aktuální ročník a způsobilost vlašimského hokeje v původním zdroji.",
@@ -4031,8 +4043,8 @@
     {
       "sourceId": "nsa",
       "status": "ok",
-      "attemptedAt": "2027-01-01T13:20:36+00:00",
-      "lastSuccess": "2027-01-01T13:20:36+00:00",
+      "attemptedAt": "2027-01-02T11:52:58+00:00",
+      "lastSuccess": "2027-01-02T11:52:58+00:00",
       "pages": [
         {
           "url": "https://nsa.gov.cz/",
@@ -4061,8 +4073,8 @@
     {
       "sourceId": "nsa-klub",
       "status": "ok",
-      "attemptedAt": "2027-01-01T13:20:36+00:00",
-      "lastSuccess": "2027-01-01T13:20:36+00:00",
+      "attemptedAt": "2027-01-02T11:52:58+00:00",
+      "lastSuccess": "2027-01-02T11:52:58+00:00",
       "pages": [
         {
           "url": "https://nsa.gov.cz/dotace/vyzva-8-2026-muj-klub-2026",
@@ -4091,7 +4103,7 @@
     {
       "sourceId": "mesto",
       "status": "error",
-      "attemptedAt": "2027-01-01T13:20:36+00:00",
+      "attemptedAt": "2027-01-02T11:52:58+00:00",
       "lastSuccess": null,
       "pages": [],
       "errors": [],
@@ -4100,7 +4112,7 @@
     {
       "sourceId": "kraj",
       "status": "error",
-      "attemptedAt": "2027-01-01T13:20:36+00:00",
+      "attemptedAt": "2027-01-02T11:52:58+00:00",
       "lastSuccess": "2026-10-04T15:51:51+00:00",
       "pages": [
         {
@@ -4126,8 +4138,8 @@
     {
       "sourceId": "hokej",
       "status": "ok",
-      "attemptedAt": "2027-01-01T13:20:36+00:00",
-      "lastSuccess": "2027-01-01T13:20:36+00:00",
+      "attemptedAt": "2027-01-02T11:52:58+00:00",
+      "lastSuccess": "2027-01-02T11:52:58+00:00",
       "pages": [
         {
           "url": "https://ceskyhokej.cz/rozcestnik-dotace",
@@ -4140,8 +4152,8 @@
     {
       "sourceId": "nabor",
       "status": "ok",
-      "attemptedAt": "2027-01-01T13:20:36+00:00",
-      "lastSuccess": "2027-01-01T13:20:36+00:00",
+      "attemptedAt": "2027-01-02T11:52:58+00:00",
+      "lastSuccess": "2027-01-02T11:52:58+00:00",
       "pages": [
         {
           "url": "https://ceskyhokej.cz/pojd-hrat-hokej",
@@ -4154,8 +4166,8 @@
     {
       "sourceId": "treneri",
       "status": "ok",
-      "attemptedAt": "2027-01-01T13:20:36+00:00",
-      "lastSuccess": "2027-01-01T13:20:36+00:00",
+      "attemptedAt": "2027-01-02T11:52:58+00:00",
+      "lastSuccess": "2027-01-02T11:52:58+00:00",
       "pages": [
         {
           "url": "https://ceskyhokej.cz/sportovni-strediska",
@@ -4168,8 +4180,8 @@
     {
       "sourceId": "mas",
       "status": "ok",
-      "attemptedAt": "2027-01-01T13:20:36+00:00",
-      "lastSuccess": "2027-01-01T13:20:36+00:00",
+      "attemptedAt": "2027-01-02T11:52:58+00:00",
+      "lastSuccess": "2027-01-02T11:52:58+00:00",
       "pages": [
         {
           "url": "https://www.masblanik.cz/",
@@ -4198,7 +4210,7 @@
     {
       "sourceId": "ddm",
       "status": "error",
-      "attemptedAt": "2027-01-01T13:20:36+00:00",
+      "attemptedAt": "2027-01-02T11:52:58+00:00",
       "lastSuccess": null,
       "pages": [],
       "errors": [],
@@ -4207,7 +4219,7 @@
     {
       "sourceId": "ddm-partneri",
       "status": "error",
-      "attemptedAt": "2027-01-01T13:20:36+00:00",
+      "attemptedAt": "2027-01-02T11:52:58+00:00",
       "lastSuccess": null,
       "pages": [],
       "errors": [],
@@ -4216,8 +4228,8 @@
     {
       "sourceId": "erasmus",
       "status": "ok",
-      "attemptedAt": "2027-01-01T13:20:36+00:00",
-      "lastSuccess": "2027-01-01T13:20:36+00:00",
+      "attemptedAt": "2027-01-02T11:52:58+00:00",
+      "lastSuccess": "2027-01-02T11:52:58+00:00",
       "pages": [
         {
           "url": "https://www.dzs.cz/en/node/1559",
@@ -4246,8 +4258,8 @@
     {
       "sourceId": "cez",
       "status": "ok",
-      "attemptedAt": "2027-01-01T13:20:36+00:00",
-      "lastSuccess": "2027-01-01T13:20:36+00:00",
+      "attemptedAt": "2027-01-02T11:52:58+00:00",
+      "lastSuccess": "2027-01-02T11:52:58+00:00",
       "pages": [
         {
           "url": "https://www.nadacecez.cz/cs/vyhlasovana-grantova-rizeni/podpora-regionu-110046",
@@ -4276,8 +4288,8 @@
     {
       "sourceId": "cez-novinky",
       "status": "ok",
-      "attemptedAt": "2027-01-01T13:20:36+00:00",
-      "lastSuccess": "2027-01-01T13:20:36+00:00",
+      "attemptedAt": "2027-01-02T11:52:58+00:00",
+      "lastSuccess": "2027-01-02T11:52:58+00:00",
       "pages": [
         {
           "url": "https://www.nadacecez.cz/",
@@ -4306,8 +4318,8 @@
     {
       "sourceId": "via",
       "status": "ok",
-      "attemptedAt": "2027-01-01T13:20:36+00:00",
-      "lastSuccess": "2027-01-01T13:20:36+00:00",
+      "attemptedAt": "2027-01-02T11:52:58+00:00",
+      "lastSuccess": "2027-01-02T11:52:58+00:00",
       "pages": [
         {
           "url": "https://www.nadacevia.cz/nabidka-programu/misto-kde-zijeme",
@@ -4328,8 +4340,8 @@
     {
       "sourceId": "vzp",
       "status": "ok",
-      "attemptedAt": "2027-01-01T13:20:36+00:00",
-      "lastSuccess": "2027-01-01T13:20:36+00:00",
+      "attemptedAt": "2027-01-02T11:52:58+00:00",
+      "lastSuccess": "2027-01-02T11:52:58+00:00",
       "pages": [
         {
           "url": "https://www.vzp.cz/pojistenci/vyhody-a-prispevky/odmena-za-prevenci/pohyb-a-dentalni-hygiena/deti",
@@ -4342,8 +4354,8 @@
     {
       "sourceId": "kaufland",
       "status": "ok",
-      "attemptedAt": "2027-01-01T13:20:36+00:00",
-      "lastSuccess": "2027-01-01T13:20:36+00:00",
+      "attemptedAt": "2027-01-02T11:52:58+00:00",
+      "lastSuccess": "2027-01-02T11:52:58+00:00",
       "pages": [
         {
           "url": "https://www.k-hockey.cz/pukypomahaji",
@@ -4356,8 +4368,8 @@
     {
       "sourceId": "kaufland-2026",
       "status": "ok",
-      "attemptedAt": "2027-01-01T13:20:36+00:00",
-      "lastSuccess": "2027-01-01T13:20:36+00:00",
+      "attemptedAt": "2027-01-02T11:52:58+00:00",
+      "lastSuccess": "2027-01-02T11:52:58+00:00",
       "pages": [
         {
           "url": "https://spolecnost.kaufland.cz/pro-novinare/newsroom/2026/zari/kaufland-startuje-4.-rocnik-projektu-puky-pomahaji.-o-rozdeleni-11-5-milionu-korun-opet-rozhodnou-zakaznici",
@@ -4370,8 +4382,8 @@
     {
       "sourceId": "vlasim",
       "status": "ok",
-      "attemptedAt": "2027-01-01T13:20:36+00:00",
-      "lastSuccess": "2027-01-01T13:20:36+00:00",
+      "attemptedAt": "2027-01-02T11:52:58+00:00",
+      "lastSuccess": "2027-01-02T11:52:58+00:00",
       "pages": [
         {
           "url": "https://hcvlasim.cz/",
@@ -4400,8 +4412,8 @@
     {
       "sourceId": "vlasim-klub",
       "status": "ok",
-      "attemptedAt": "2027-01-01T13:20:36+00:00",
-      "lastSuccess": "2027-01-01T13:20:36+00:00",
+      "attemptedAt": "2027-01-02T11:52:58+00:00",
+      "lastSuccess": "2027-01-02T11:52:58+00:00",
       "pages": [
         {
           "url": "https://hcvlasim.cz/text/klub2026",
@@ -4430,8 +4442,8 @@
     {
       "sourceId": "vlasim-erasmus",
       "status": "ok",
-      "attemptedAt": "2027-01-01T13:20:36+00:00",
-      "lastSuccess": "2027-01-01T13:20:36+00:00",
+      "attemptedAt": "2027-01-02T11:52:58+00:00",
+      "lastSuccess": "2027-01-02T11:52:58+00:00",
       "pages": [
         {
           "url": "https://hcvlasim.cz/text/complexcore",
@@ -4460,28 +4472,28 @@
     {
       "sourceId": "historie-partneru",
       "status": "ok",
-      "attemptedAt": "2027-01-01T13:20:36+00:00",
-      "lastSuccess": "2027-01-01T13:20:36+00:00",
+      "attemptedAt": "2027-01-02T11:52:58+00:00",
+      "lastSuccess": "2027-01-02T11:52:58+00:00",
       "pages": [
         {
           "url": "https://www.ivlasim.cz/index.php/hokejova-sezona-202324-klepe-na-dvere",
-          "hash": "3371148dc8496b3e334452d05e2be645a8d58357e2fe175a6d321196aa730fb6"
-        },
-        {
-          "url": "https://www.ivlasim.cz/firma/vinoteka-miluse",
-          "hash": "a6f2d9e44bad5b1b57fa30066fd08fa60e9ce17d1ecf14117c3c3b7b7c791296"
+          "hash": "3833fce3196b22acaa2cc8ac0bdd9cdc76da64518172436f8bfeb03756ffb122"
         },
         {
           "url": "https://www.ivlasim.cz/firma/charita-vlasim",
-          "hash": "76ccc94806f331b60ad3e3e4cf9035f2167f35a39e0800efa952e39f52c60f0f"
+          "hash": "2f093d2ec5104d22d98b622a7cd3ea903c94f9622940972ea61fb5fb3f4f9c88"
+        },
+        {
+          "url": "https://www.ivlasim.cz/firma/vinoteka-miluse",
+          "hash": "a17bd3e648258b64f8243873814e71c1b9026c9e0441d0b8750539fefe1b9d7c"
         },
         {
           "url": "https://www.ivlasim.cz/reklama/partner",
-          "hash": "2d9c8ed62ad1d814fc15eb199af118cb709b53a68e83adb708072726e6839be3"
+          "hash": "2732d80bc9aec17cd43eeb655847f079f4a3bb77680bbf6f6dc3e476a8b38ead"
         },
         {
           "url": "https://www.ivlasim.cz/vlasim-ziskala-evropskou-dotaci-176-milionu-korun-na-chodnik-smerem-k-pavlovicim",
-          "hash": "854fdaabaa77f026773ea27ed9f5cb7bc08d4c60e296922fc2c8f17ef49f48ff"
+          "hash": "439e9eae4db5d5c91e0701cdb4f337be768412fda2292a6ea8857a007a0f9580"
         }
       ],
       "errors": [],
@@ -4490,8 +4502,8 @@
     {
       "sourceId": "niersberger",
       "status": "ok",
-      "attemptedAt": "2027-01-01T13:20:36+00:00",
-      "lastSuccess": "2027-01-01T13:20:36+00:00",
+      "attemptedAt": "2027-01-02T11:52:58+00:00",
+      "lastSuccess": "2027-01-02T11:52:58+00:00",
       "pages": [
         {
           "url": "https://www.niersberger.cz/sponzorujeme",
@@ -4508,8 +4520,8 @@
     {
       "sourceId": "benea",
       "status": "ok",
-      "attemptedAt": "2027-01-01T13:20:36+00:00",
-      "lastSuccess": "2027-01-01T13:20:36+00:00",
+      "attemptedAt": "2027-01-02T11:52:58+00:00",
+      "lastSuccess": "2027-01-02T11:52:58+00:00",
       "pages": [
         {
           "url": "https://www.benea-shop.cz/cz/kontakt",
@@ -4522,8 +4534,8 @@
     {
       "sourceId": "fotbal",
       "status": "ok",
-      "attemptedAt": "2027-01-01T13:20:36+00:00",
-      "lastSuccess": "2027-01-01T13:20:36+00:00",
+      "attemptedAt": "2027-01-02T11:52:58+00:00",
+      "lastSuccess": "2027-01-02T11:52:58+00:00",
       "pages": [
         {
           "url": "https://www.fcsbvlasim.cz/klub/partneri",
@@ -4536,12 +4548,12 @@
     {
       "sourceId": "kladno",
       "status": "ok",
-      "attemptedAt": "2027-01-01T13:20:36+00:00",
-      "lastSuccess": "2027-01-01T13:20:36+00:00",
+      "attemptedAt": "2027-01-02T11:52:58+00:00",
+      "lastSuccess": "2027-01-02T11:52:58+00:00",
       "pages": [
         {
           "url": "https://rytirikladno.cz/",
-          "hash": "c7d46e6fd519b5176452dcb0dcfb458d3813865067970bdb8eda1271b1ce482c"
+          "hash": "3e6f4897d413845b9f29bf19bff209e401921ef7f31bcff5360fa4b00ad2a4c0"
         },
         {
           "url": "https://rytirikladno.cz/partners",
@@ -4558,12 +4570,12 @@
     {
       "sourceId": "hokej-zpravy",
       "status": "ok",
-      "attemptedAt": "2027-01-01T13:20:36+00:00",
-      "lastSuccess": "2027-01-01T13:20:36+00:00",
+      "attemptedAt": "2027-01-02T11:52:58+00:00",
+      "lastSuccess": "2027-01-02T11:52:58+00:00",
       "pages": [
         {
           "url": "https://www.hokej.cz/",
-          "hash": "a20dc36715e43a4af720ca6740a05d3ded1cd4cb806e4fb533652c431aa5bdaa"
+          "hash": "c12f13c137c237bea922a23b9068ca8d8effcdc9ab2992b6e1dfc102bbcb965d"
         }
       ],
       "errors": [],
@@ -4572,7 +4584,7 @@
     {
       "sourceId": "kuklenska",
       "status": "error",
-      "attemptedAt": "2027-01-01T13:20:36+00:00",
+      "attemptedAt": "2027-01-02T11:52:58+00:00",
       "lastSuccess": null,
       "pages": [],
       "errors": [],
@@ -4581,8 +4593,8 @@
     {
       "sourceId": "aikido",
       "status": "ok",
-      "attemptedAt": "2027-01-01T13:20:36+00:00",
-      "lastSuccess": "2027-01-01T13:20:36+00:00",
+      "attemptedAt": "2027-01-02T11:52:58+00:00",
+      "lastSuccess": "2027-01-02T11:52:58+00:00",
       "pages": [
         {
           "url": "https://www.darujme.cz/projekt/1212287",
@@ -4607,12 +4619,12 @@
     {
       "sourceId": "krouzky",
       "status": "ok",
-      "attemptedAt": "2027-01-01T13:20:36+00:00",
-      "lastSuccess": "2027-01-01T13:20:36+00:00",
+      "attemptedAt": "2027-01-02T11:52:58+00:00",
+      "lastSuccess": "2027-01-02T11:52:58+00:00",
       "pages": [
         {
           "url": "https://www.darujme.cz/darujemekrouzky",
-          "hash": "4090060d988462546fd271301a9354ee661d73e9e99430dfa960809a5c32a9ca"
+          "hash": "432ba237c144885e7107f34f914aae445b1743e420358bab54154b90892bdac5"
         },
         {
           "url": "https://www.darujme.cz/vyzvat/1208029",
@@ -4633,8 +4645,8 @@
     {
       "sourceId": "cus",
       "status": "ok",
-      "attemptedAt": "2027-01-01T13:20:36+00:00",
-      "lastSuccess": "2027-01-01T13:20:36+00:00",
+      "attemptedAt": "2027-01-02T11:52:58+00:00",
+      "lastSuccess": "2027-01-02T11:52:58+00:00",
       "pages": [
         {
           "url": "https://sck.cuscz.cz/",
@@ -5389,10 +5401,18 @@
       "failed": 5,
       "pages": 78,
       "signals": 65
+    },
+    {
+      "at": "2027-01-02T11:52:58+00:00",
+      "sources": 30,
+      "ok": 25,
+      "failed": 5,
+      "pages": 78,
+      "signals": 65
     }
   ],
   "lastRun": {
-    "at": "2027-01-01T13:20:36+00:00",
+    "at": "2027-01-02T11:52:58+00:00",
     "sources": 30,
     "ok": 25,
     "failed": 5,
